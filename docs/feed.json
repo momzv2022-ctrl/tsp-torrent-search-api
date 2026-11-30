@@ -7,11 +7,11 @@
   "upstream": {
     "repo": "prajwalch/TorrentSearch",
     "url": "https://github.com/prajwalch/TorrentSearch",
-    "commit": "fb9e66cd137d4ed85284cae35aac1414b5b4fd57",
-    "committed_at": "2026-11-22T13:51:48Z",
+    "commit": "aa71de9f22736d4c3e460216db6edcaccb207336",
+    "committed_at": "2026-11-30T15:12:49Z",
     "dir": "app/src/main/kotlin/com/prajwalch/torrentsearch/providers",
     "providers": 46,
-    "synced_at": "2026-11-23T15:58:26Z"
+    "synced_at": "2026-11-30T16:55:06Z"
   },
   "count": 18,
   "indexes": [
